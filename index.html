@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payal Kumari | Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7ff;
+      --ink: #17203d;
+      --soft: #4c5678;
+      --card: #fff;
+      --line: #d5daf0;
+      --accent: #4338ca;
+      --on: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #101529;
+        --ink: #eef0ff;
+        --soft: #b4bbdc;
+        --card: #1a2140;
+        --line: #313a66;
+        --accent: #a5b4fc;
+        --on: #101529;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.65 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    nav, section, footer { width: 100%; max-width: 900px; margin: auto; padding: 20px; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; justify-content: space-between; }
+    a { color: var(--accent); }
+    nav a { text-decoration: none; font-weight: 600; }
+    nav div { display: flex; gap: 16px; flex-wrap: wrap; }
+    nav a, .btn { min-height: 44px; display: inline-flex; align-items: center; }
+    section { padding-top: 48px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
+    h1 { font: 700 clamp(2.4rem, 8vw, 4.5rem)/1.1 Georgia, serif; margin-bottom: 16px; }
+    h2 { font: 700 1.8rem Georgia, serif; margin-bottom: 18px; }
+    p { color: var(--soft); max-width: 60ch; }
+    .btn {
+      margin-top: 24px; padding: 12px 22px; border-radius: 8px;
+      background: var(--accent); color: var(--on); text-decoration: none;
+      font-weight: 600; border: 0; font-size: 1rem; cursor: pointer;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+    .card { min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+    .card h3 { margin-bottom: 8px; }
+    ul { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
+    li { border: 2px solid var(--accent); border-radius: 30px; padding: 6px 16px; }
+    input, textarea {
+      display: block; width: 100%; max-width: 480px; margin-top: 12px; padding: 12px;
+      border: 1px solid var(--line); border-radius: 8px; background: var(--card);
+      color: var(--ink); font: inherit;
+    }
+    @media (min-width: 768px) {
+      nav, section, footer { padding-left: 24px; padding-right: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Payal Kumari</a>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section id="home">
+    <h1>Hello, I’m Payal Kumari.</h1>
+    <p>A BSc Data Science student learning to work with data, code and the web.</p>
+    <a class="btn" href="#projects">See my projects</a>
+  </section>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m pursuing a BSc in Data Science and building my knowledge of programming, statistics and databases. This page is where I share what I learn and make.</p>
+  </section>
+
+  <section id="skills">
+    <h2>What I’m learning</h2>
+    <!-- Keep only skills you really know or are learning -->
+    <ul>
+      <li>Python</li>
+      <li>Statistics</li>
+      <li>SQL</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>Git and GitHub</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <!-- Replace these examples with your own work -->
+    <div class="grid">
+      <div class="card">
+        <h3>Personal portfolio</h3>
+        <p>A responsive single-page website about my studies and skills.</p>
+      </div>
+      <div class="card">
+        <h3>Student marks analysis</h3>
+        <p>A practice project finding averages and trends in marks data.</p>
+      </div>
+      <div class="card">
+        <h3>Simple database</h3>
+        <p>A small SQL exercise for storing and searching records.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact me</h2>
+    <p>Write a message and your email app will open with it.</p>
+    <!-- Replace with your own email address -->
+    <form action="mailto:yourname@example.com" method="post" enctype="text/plain">
+      <input name="Name" placeholder="Your name" aria-label="Your name" required>
+      <textarea name="Message" rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Payal Kumari. <a href="#home">Back to top</a></p>
+  </footer>
+</body>
+</html>
